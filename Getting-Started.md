@@ -19,3 +19,9 @@ My GitHub username is [USERNAME] and my account is already set up with 2FA.
 
 Thanks!
 ```
+
+### Step 3. Get access to this repo
+
+Ask in **#opp-federalist**  to be added to https://github.com/GSA/opp-federalist. 
+
+After someone has invited you _(ping Jeremy if no response)_, accept the invite at https://github.com/GSA/opp-federalist/invitations.
