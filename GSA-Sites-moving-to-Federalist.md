@@ -11,21 +11,18 @@ citizenscience.gov
 Kelly Olson, Tammy White
 Regular Updates-29 pages and 46 posts, Dynamic accordion plugins, Co-author plugin, contact form, no comments. 
 Probably needs WP due to frequency of updates and may be able to go to Challenge.gov property. Would need to find functionality for contact form if moved to Federalist. 
-Federalist
 
 Citizen Science Toolkit (OPP)
 crowdsourcing-toolkit.sites.usa.gov
 Kelly Olson, Tammy White
 19 pages and 26 posts. Blog hasn’t been updated in two years, not a lot of specific functionality. Seems like site is a static resource.
 Stale site, seemingly not updated. Same as above or could be Federalist. 
-Federalist
 
 U.S. Public Participation Playbook (OPP)
 participation.usa.gov
 Justin Herman
 Single page app. Hasn’t been updated recently. No posts. It is 100% static page. 
-Static page, prime candidate for federalist. 
-Federalist
+prime candidate for federalist
 
 Ethics.Data.gov (OPP)
 ethics.data.gov
@@ -64,6 +61,7 @@ Sites.usa.gov
 Jacob Parcell
 N/A-program is sunsetting
 When shutdown will create static page ala https://epa-notice.usa.gov/, potentially in federalist. 
+If we put Sites support email address on static page, Karen will answer.
 
 ECPIC (OPP)
 ecpic.sites.usa.gov
