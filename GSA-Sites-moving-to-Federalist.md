@@ -6,13 +6,6 @@ There are currently 15 Sites.USA.gov customers in GSA and the GSA CTO requested 
 
 GSA/TTS Clients
 
-Site/Org Owner
-Link
-Contacts
-Functionality and Size Overview
-Thoughts on Transition to Federalist? 
-Program Preference
-
 Citizen Science.gov and Federal Crowdsourcing (OPP)
 citizenscience.gov
 Kelly Olson, Tammy White
