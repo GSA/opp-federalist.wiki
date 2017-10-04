@@ -53,25 +53,18 @@ Phil Ashlock
 7 posts, a bunch of pages, has a bunch of contact forms on the the page. 
 Using a lot of surveys, so seemingly needs WP. However, leveraging a third party survey tool may address need and could be a federalist client.
 
-
 DigitalGov (OPP)
 https://www.digitalgov.gov/
 Jeremy Zilar 
 Toni Bonitto
 Moving to Federalist
-Moving to Federalist
-
-
 
 Digital Citizen Services Summit (OPP)
 summit.digitalgov.gov
 Jeremy Zilar 
 Toni Bonitto
-
-
 Dead site, Not sure if TTS will ever have this event again
 Should move to Federalist
-
 
 Sites.USA.gov (OPP)
 Sites.usa.gov
@@ -79,13 +72,11 @@ Jacob Parcell
 N/A-program is sunsetting
 When shutdown will create static page ala https://epa-notice.usa.gov/, potentially in federalist. 
 
-
 ECPIC (OPP)
 ecpic.sites.usa.gov
 Dan York
 Recently launched. 12 pages, no posts. Static pages, not much functionality.
 Static page as of now, could be Federalist. 
-
 
 Unified Shared Services Management (OGP)
 www.ussm.gov
@@ -93,7 +84,6 @@ Robert Wuhrman, robert.wuhrman@gsa.gov, Austin Price,
 austin.price@gsa.gov
 129 pages- lots of images, diagram and PDF’s
 Medium design work, would need to build some things out. Complex site, but static. Could move to federalist. 
-
 
 CIO.gov/CIO Council (OGP)
 https://www.cio.gov/
@@ -104,7 +94,6 @@ kelley.randazzo@gsa.gov
 159 pages and 502 posts. Not a lot of interactive content. No comments allowed on site and there are no surveys. Has a unique design. Lots of PDF’s images and diagrams.
 Heavy CSS work - Easiest to move to WordPress with a copy of the theme - would negate almost any dev work.  The design might be hard to replicate in Federalist. This is a big site, but for the most part it is static. Could potentially move to federalist, but would take a big lift. 
 
-
 Federal Privacy Council (OGP)
 https://www.fpc.gov/
 Nolan Morrison nolan.morrison@gsa.gov
@@ -114,19 +103,16 @@ Custom Design on site, 18 pages, 250 blog posts that are treated as pages---all 
 Lots of PDF’s, images and diagrams.
 Heavy CSS work - Easiest to move to WordPress with a copy of the theme - would negate almost any dev work. Technically a number of static pages, but design would be hard to replicate on Federalist. 
 
-
 Mobile Services Category Team (FAS)
 https://msct.sites.usa.gov/
 jon.johnson@gsa.gov  Rick Jones
 1 blog post, 18 pages, no contact forms, prime candidate for static 
 Prime candidate for federalist, they don’t have any design work here. The WDS theme in Federalist would improve site.
 
-
 Presidential Transition Directory (COMMS)
 presidentialtransition.usa.gov
 Sarah Bryant
 Sarah.bryant@gsa.gov 
-
 Jeff Woodworth
 jeffrey.woodworth@gsa.gov,
 Static Site. They just plan to archive the site. The person who was working on it, took another role. 
