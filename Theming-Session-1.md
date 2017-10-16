@@ -22,6 +22,8 @@ Within Jekyll, things that are not part of the template belong in markdown files
 
 Permalink comes from name of file  
 
+Can edit files directly on Github, then Preview. 
+
 
 
 
