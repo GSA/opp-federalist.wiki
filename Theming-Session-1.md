@@ -1,0 +1,1 @@
+Can store documents (excel spreadsheets, PNG) directly on Federalist/GitHub but no more than 1GB. Amin asked "what do I do with the stuff in my S3 bucket?"
