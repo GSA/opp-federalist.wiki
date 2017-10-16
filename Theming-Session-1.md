@@ -20,10 +20,5 @@ Amy is pulling from assets/uswds 1.3.1.
 
 within Jekyll, things that are not part of the template belong in markdown files. filed under pages. md is for markdown. should inherit layout from page folder   
 
-Backlog (probably not the best use of this term, but this is stuff we want to come back to later): 
 
-1) Can store documents (excel spreadsheets, PNG) directly on Federalist/GitHub but no more than 1GB. Amin asked "what do I do with the stuff in my S3 bucket?" Amin would like a document about that. 
-688MB was size of FedRamp.gov data dump.
- 
-2) See Web Design Standards for image sizes. Images are hard. 
 
