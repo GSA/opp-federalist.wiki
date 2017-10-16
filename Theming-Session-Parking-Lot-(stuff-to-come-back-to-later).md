@@ -6,3 +6,5 @@ Parking Lot:
 2. See Web Design Standards for image sizes. Images are hard.
 
 3. workflow with others
+
+4. side navs that change depending on what page you are on
