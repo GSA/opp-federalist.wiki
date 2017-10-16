@@ -32,4 +32,6 @@ copy tables from webinspector tool
 
 default gets pulled into every page without you telling it to. can have different layouts for playbooks, etc. don't have to always use page.  
 
+add link so you can go to Github and edit it - Will's favorite thing to add to every page. 
+
 
