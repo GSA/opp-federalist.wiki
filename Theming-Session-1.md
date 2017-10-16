@@ -18,7 +18,11 @@ Default gets loaded for every site. Default folder should go under layouts. Kyle
 
 Amy is pulling from assets/uswds 1.3.1. 
 
-within Jekyll, things that are not part of the template belong in markdown files. filed under pages. md is for markdown. should inherit layout from page folder   
+Within Jekyll, things that are not part of the template belong in markdown files, filed under pages. md is for markdown. For example, a page of Amy's toolkit should inherit the layout from the page folder. Plus everything under default.  
+
+Permalink comes from name of file  
+
+
 
 
 
