@@ -26,9 +26,7 @@ Can edit files directly on Github, then Preview.
 
 Atom text code editor is in IT Standards profile. 
 
-md - markdown - does not play nice with bullets
-ordered list, use numbers
-for bullets, use dashes 
+md - markdown - does not play nice with bullets. ordered list, use numbers. for bullets, use dashes 
 
 copy tables from webinspector tool 
 
