@@ -24,7 +24,14 @@ Permalink comes from name of file
 
 Can edit files directly on Github, then Preview. 
 
+Atom text code editor is in IT Standards profile. 
 
+md - markdown - does not play nice with bullets
+ordered list, use numbers
+for bullets, use dashes 
 
+copy tables from webinspector tool 
+
+default gets pulled into every page without you telling it to 
 
 
