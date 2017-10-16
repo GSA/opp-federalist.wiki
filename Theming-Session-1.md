@@ -32,6 +32,6 @@ for bullets, use dashes
 
 copy tables from webinspector tool 
 
-default gets pulled into every page without you telling it to 
+default gets pulled into every page without you telling it to. can have different layouts for playbooks, etc. don't have to always use page.  
 
 
