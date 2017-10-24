@@ -1,4 +1,3 @@
-
 **These are the OPP properties that are moving to Federalist from Sites**
 * [U.S. Public Participation Playbook](https://github.com/GSA/opp-federalist/wiki/U.S.-Public-Participation-Playbook)
 * [Citizen Science and Federal Crowdsourcing](https://github.com/GSA/opp-federalist/wiki/Citizen-Science-and-Federal-Crowdsourcing)
