@@ -5,32 +5,23 @@
 * [DigitalGov.gov](#)
 * [FedRamp.gov](https://github.com/GSA/opp-federalist/wiki/FedRAMP.gov)
 * [Feedback.usa.gov](https://github.com/GSA/opp-federalist/wiki/feedback.usa.gov)
-* [DigitalGov.gov](#)
 
 **Other sites moving to Federalist around this time**
 * [sdg.data.gov](#)
 
+Site and Status: pretty google doc https://docs.google.com/document/d/1QiH-eIsVyRMvF8IxmAqT11mrYoyovHWgDHFDGXPu_1g/edit
+  
+U.S. Public Participation Playbook - green 
 
-Site
-Status  
-U.S. Public Participation Playbook
+Citizen Science and Federal Crowdsourcing Toolkit - yellow
 
+Citizen Science Toolkit - yellow 
 
-Citizen Science and Federal Crowdsourcing Toolkit
+DigitalGov.gov - yellow
 
+FedRamp.gov - yellow
 
-Citizen Science Toolkit
-
-
-DigitalGov.gov
-
-
-FedRamp.gov
-
-
-Feedback.usa.gov 
-
-
+Feedback.usa.gov - red 
 
 Key:
 
