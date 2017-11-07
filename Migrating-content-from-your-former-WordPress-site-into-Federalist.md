@@ -17,6 +17,7 @@ wget \
          www.website.org/tutorials/html/
 ```
 more info(http://www.linuxjournal.com/content/downloading-entire-web-site-wget)
+
 4. Download your entire, static site from the internet using a tool like wget.  Then take all the flatted html files and manually move them to your Jekyll install.
 3. Manually copy and paste your pages and posts from the web browser into your Jekyll markdown files.
 
