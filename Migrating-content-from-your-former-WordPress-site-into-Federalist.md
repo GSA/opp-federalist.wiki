@@ -14,7 +14,7 @@ wget \
      --restrict-file-names=windows \
      --domains website.org \
      --no-parent \
-         www.website.org/tutorials/html/
+         www.digitalgov.gov/
 ```
 more info(http://www.linuxjournal.com/content/downloading-entire-web-site-wget)
 
